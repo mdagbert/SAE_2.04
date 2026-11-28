@@ -5,9 +5,9 @@ Il comporte une partie client et une partie administrateur, protégées par une 
 
 > La démo en ligne n'est plus disponible. Voici des captures d'écran du site :
 
-![Écran de connexion](images/authentification.png)
-![Liste d'envies](images/liste-envie.png)
-![Graphiques administrateur](images/graphic.png)
+![Écran de connexion](authentification.png)
+![Liste d'envies](liste-envie.png)
+![Graphiques administrateur](graphic.png)
 
 ## Fonctionnalités
 
