@@ -7,8 +7,10 @@ Il comporte une partie client et une partie administrateur, protégées par une 
 
 ![Écran de connexion](authentification.png)
 Page d'authentification sécurisée.
+
 ![Liste d'envies](liste-envie.png)
 Liste d'envie et historique de l'utilisateur connecté.
+
 ![Graphiques administrateur](graphic.png)
 graphique administrateur.
 
