@@ -6,8 +6,11 @@ Il comporte une partie client et une partie administrateur, protégées par une 
 > La démo en ligne n'est plus disponible. Voici des captures d'écran du site :
 
 ![Écran de connexion](authentification.png)
+Page d'authentification sécurisée.
 ![Liste d'envies](liste-envie.png)
+Liste d'envie et historique de l'utilisateur connecté.
 ![Graphiques administrateur](graphic.png)
+graphique administrateur.
 
 ## Fonctionnalités
 
